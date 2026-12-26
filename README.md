@@ -136,6 +136,7 @@ patch:
 
 - 聯想元件、`predict.db` 資料庫格式與設定方式：RIME 官方的 [`rime/librime-predict`](https://github.com/rime/librime-predict)。官方亦提供 [`predict.db` 參考詞庫](https://github.com/rime/librime-predict/releases/download/data-1.0/predict.db)。
 - 繁體中文及粵語語法模型處理：[`JACKCHAN000/rime-corpus-processing`](https://github.com/JACKCHAN000/rime-corpus-processing)。
+- `zh-hant-cantonese.gram` 以 [`lotem/rime-octagram-data`](https://github.com/lotem/rime-octagram-data) 為底本，`essay-cantonese.txt` 的詞表主要來自 [`rime/rime-essay`](https://github.com/rime/rime-essay)，兩者均依 LGPL-3.0 發布。
 - 輸入引擎與 Lua 擴充：[`rime/librime`](https://github.com/rime/librime)、[`hchunhui/librime-lua`](https://github.com/hchunhui/librime-lua)。
 
 其他設定、腳本及詞庫的來源資訊請參閱各檔案內的註解；使用與再散布時請依各來源的授權條款辦理。
